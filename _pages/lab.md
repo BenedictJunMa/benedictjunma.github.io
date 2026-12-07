@@ -23,6 +23,8 @@ profiles:
       <p>Contact:</p>
       <p>junm@hkust-gz.edu.cn</p>
   - align: left
+    content: title_phd.md
+  - align: left
     image: gaoborui.jpg
     content: about_gaoborui.md
     image_circular: false # crops the image to make it circular
