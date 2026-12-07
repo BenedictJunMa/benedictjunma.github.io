@@ -56,7 +56,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Contact:</p>
-      <p>yiwang@hkust-gz.edu.cn</p>
+      <p>ywang616@connect.hkust-gz.edu.cn</p>
   - align: left
     image: yinzecheng.jpg
     content: about_yinzecheng.md
