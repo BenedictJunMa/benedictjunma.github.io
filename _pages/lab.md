@@ -74,6 +74,8 @@ profiles:
       <p>Contact:</p>
       <p>jxu748@connect.hkust-gz.edu.cn</p>
   - align: left
+    content: title_rbm.md
+  - align: left
     image: sherzod.jpg
     content: about_sherzod.md
     image_circular: false # crops the image to make it circular
@@ -81,12 +83,16 @@ profiles:
       <p>Contact:</p>
       <p>sy074@connect.hkust-gz.edu.cn</p>
   - align: left
+    content: title_msc.md
+  - align: left
     image: liuchanghao.jpg
     content: about_liuchanghao.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Contact:</p>
       <p>cliu717@connect.hkust-gz.edu.cn</p>
+  - align: left
+    content: title_ra.md
   - align: left
     image: yanjinyi.jpg
     content: about_yanjinyi.md
@@ -116,12 +122,16 @@ profiles:
       #<p>Contact:</p>
       #<p>To be updated</p>
   - align: left
+    content: title_visiting.md
+  - align: left
     image: luiz.jpg
     content: about_luiz.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Contact:</p>
       <p>lfrl159@connect.hkust-gz.edu.cn</p>
+  - align: left
+    content: title_former.md
   - align: left
     image: gusongtao.jpg
     content: about_gusongtao.md
