@@ -1,2 +1,2 @@
-Visiting Students
+Visiting Research Students
 ---
