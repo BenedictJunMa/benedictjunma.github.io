@@ -1,2 +1,2 @@
-PhD Students
+Ph.D. Students
 ---
