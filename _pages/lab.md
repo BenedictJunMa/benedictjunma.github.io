@@ -79,14 +79,14 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Contact:</p>
-      <p>To be updated</p>
+      <p>sy074@connect.hkust-gz.edu.cn</p>
   - align: left
     image: liuchanghao.jpg
     content: about_liuchanghao.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Contact:</p>
-      <p>To be updated</p>
+      <p>cliu717@connect.hkust-gz.edu.cn</p>
   - align: left
     image: yanjinyi.jpg
     content: about_yanjinyi.md
