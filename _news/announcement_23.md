@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-📑 New paper from iLSCA "[Inventory-aware order fulfillment in robotic cellular warehousing systems: Source protection and replenishment coordination](10.1016/j.jii.2026.101242)", has been published in Journal of Industrial Information Integration (TOP, IF = 11.2). 
+📑 New paper from the iLSCA Lab "[Inventory-aware order fulfillment in robotic cellular warehousing systems: Source protection and replenishment coordination](https://doi.org/10.1016/j.jii.2026.101242)", has been published in the Journal of Industrial Information Integration (TOP, IF = 11.2). 
